@@ -1,0 +1,1215 @@
+[0m07:37:22.053322 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1da0d430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1da89eb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1d60ec00>]}
+
+
+============================== 07:37:22.062071 | 852214da-b742-437f-b5ad-542e82075d25 ==============================
+[0m07:37:22.062071 [info ] [MainThread]: Running with dbt=1.10.13
+[0m07:37:22.063289 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'empty': 'False', 'partial_parse': 'True', 'log_path': '/root/dbt/test_dbt/logs', 'printer_width': '80', 'log_format': 'default', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'write_json': 'True', 'static_parser': 'True', 'quiet': 'False', 'fail_fast': 'False', 'no_print': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt run --select my_first_dbt_model', 'debug': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'use_experimental_parser': 'False', 'version_check': 'True', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'profiles_dir': '/root/.dbt'}
+[0m07:37:22.463704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1d6dc3e0>]}
+[0m07:37:22.599874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1f774680>]}
+[0m07:37:22.601416 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m07:37:22.795535 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m07:37:22.796827 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m07:37:22.797633 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1c731ee0>]}
+[0m07:37:25.506850 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m07:37:25.527288 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1b762330>]}
+[0m07:37:25.702535 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:37:25.705626 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:37:25.729431 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1cb7ef60>]}
+[0m07:37:25.730331 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m07:37:25.731080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1cb08620>]}
+[0m07:37:25.733574 [info ] [MainThread]: 
+[0m07:37:25.734326 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m07:37:25.734989 [info ] [MainThread]: 
+[0m07:37:25.735958 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m07:37:25.738115 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas'
+[0m07:37:25.843826 [debug] [ThreadPool]: Using postgres connection "list_datas"
+[0m07:37:25.845294 [debug] [ThreadPool]: On list_datas: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m07:37:25.846762 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:37:25.872404 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.025 seconds
+[0m07:37:25.875024 [debug] [ThreadPool]: On list_datas: Close
+[0m07:37:25.877834 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_datas, now list_datas_public)
+[0m07:37:25.889828 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:37:25.890601 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m07:37:25.891222 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m07:37:25.906841 [debug] [ThreadPool]: SQL status: BEGIN in 0.016 seconds
+[0m07:37:25.907564 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:37:25.908245 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m07:37:25.937897 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.029 seconds
+[0m07:37:25.940462 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m07:37:25.941366 [debug] [ThreadPool]: On list_datas_public: Close
+[0m07:37:25.951125 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:25.951877 [debug] [MainThread]: On master: BEGIN
+[0m07:37:25.952714 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m07:37:25.970454 [debug] [MainThread]: SQL status: BEGIN in 0.018 seconds
+[0m07:37:25.971150 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:25.971945 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m07:37:25.983485 [debug] [MainThread]: SQL status: SELECT 0 in 0.011 seconds
+[0m07:37:25.985859 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1bfabf50>]}
+[0m07:37:25.986758 [debug] [MainThread]: On master: ROLLBACK
+[0m07:37:25.987961 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:25.988642 [debug] [MainThread]: On master: BEGIN
+[0m07:37:25.990061 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m07:37:25.990755 [debug] [MainThread]: On master: COMMIT
+[0m07:37:25.991411 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:25.992012 [debug] [MainThread]: On master: COMMIT
+[0m07:37:25.993079 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:37:25.993762 [debug] [MainThread]: On master: Close
+[0m07:37:26.000596 [debug] [Thread-1 (]: Began running node model.test_dbt.my_first_dbt_model
+[0m07:37:26.002055 [info ] [Thread-1 (]: 1 of 1 START sql table model public.my_first_dbt_model ......................... [RUN]
+[0m07:37:26.003076 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now model.test_dbt.my_first_dbt_model)
+[0m07:37:26.004136 [debug] [Thread-1 (]: Began compiling node model.test_dbt.my_first_dbt_model
+[0m07:37:26.020412 [debug] [Thread-1 (]: Writing injected SQL for node "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.021869 [debug] [Thread-1 (]: Began executing node model.test_dbt.my_first_dbt_model
+[0m07:37:26.112280 [debug] [Thread-1 (]: Writing runtime sql for node "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.114344 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.115274 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: BEGIN
+[0m07:37:26.115985 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m07:37:26.133466 [debug] [Thread-1 (]: SQL status: BEGIN in 0.017 seconds
+[0m07:37:26.134303 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.135066 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+
+  
+    
+
+  create  table "datas"."public"."my_first_dbt_model__dbt_tmp"
+  
+  
+    as
+  
+  (
+    /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+select * 
+from "datas"."public"."users" 
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+  );
+  
+[0m07:37:26.323480 [debug] [Thread-1 (]: SQL status: SELECT 8 in 0.187 seconds
+[0m07:37:26.343926 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.344769 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."my_first_dbt_model__dbt_tmp" rename to "my_first_dbt_model"
+[0m07:37:26.346646 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m07:37:26.375039 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:37:26.375989 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.376764 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:37:26.401960 [debug] [Thread-1 (]: SQL status: COMMIT in 0.024 seconds
+[0m07:37:26.414102 [debug] [Thread-1 (]: Applying DROP to: "datas"."public"."my_first_dbt_model__dbt_backup"
+[0m07:37:26.426426 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:37:26.427316 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+drop table if exists "datas"."public"."my_first_dbt_model__dbt_backup" cascade
+[0m07:37:26.428732 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.001 seconds
+[0m07:37:26.433609 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: Close
+[0m07:37:26.436673 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '852214da-b742-437f-b5ad-542e82075d25', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1f899040>]}
+[0m07:37:26.437869 [info ] [Thread-1 (]: 1 of 1 OK created sql table model public.my_first_dbt_model .................... [[32mSELECT 8[0m in 0.43s]
+[0m07:37:26.439216 [debug] [Thread-1 (]: Finished running node model.test_dbt.my_first_dbt_model
+[0m07:37:26.442307 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:26.442930 [debug] [MainThread]: On master: BEGIN
+[0m07:37:26.443569 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m07:37:26.459615 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m07:37:26.460281 [debug] [MainThread]: On master: COMMIT
+[0m07:37:26.460907 [debug] [MainThread]: Using postgres connection "master"
+[0m07:37:26.461559 [debug] [MainThread]: On master: COMMIT
+[0m07:37:26.462705 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:37:26.463369 [debug] [MainThread]: On master: Close
+[0m07:37:26.464181 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m07:37:26.464761 [debug] [MainThread]: Connection 'model.test_dbt.my_first_dbt_model' was properly closed.
+[0m07:37:26.465450 [info ] [MainThread]: 
+[0m07:37:26.466299 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.73 seconds (0.73s).
+[0m07:37:26.467776 [debug] [MainThread]: Command end result
+[0m07:37:26.503860 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:37:26.506677 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:37:26.517330 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m07:37:26.517912 [info ] [MainThread]: 
+[0m07:37:26.518797 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m07:37:26.519536 [info ] [MainThread]: 
+[0m07:37:26.520312 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m07:37:26.522068 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 4.590779, "process_in_blocks": "2584", "process_kernel_time": 0.919114, "process_mem_max_rss": "123632", "process_out_blocks": "2664", "process_user_time": 6.579909}
+[0m07:37:26.522997 [debug] [MainThread]: Command `dbt run` succeeded at 07:37:26.522801 after 4.59 seconds
+[0m07:37:26.523753 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1d94e9c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1d94f800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x735f1cb0a240>]}
+[0m07:37:26.524491 [debug] [MainThread]: Flushing usage events
+[0m07:37:28.088780 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:46:44.366676 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3814a081a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f381396a450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3813969ca0>]}
+
+
+============================== 07:46:44.374614 | 7dc68195-8ee3-4c2f-8404-71d0c6f56eaa ==============================
+[0m07:46:44.374614 [info ] [MainThread]: Running with dbt=1.10.13
+[0m07:46:44.375723 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'introspect': 'True', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'static_parser': 'True', 'empty': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'log_path': '/root/dbt/test_dbt/logs', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/root/.dbt', 'target_path': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select my_first_dbt_model', 'log_cache_events': 'False', 'fail_fast': 'False', 'write_json': 'True', 'quiet': 'False', 'log_format': 'default', 'debug': 'False', 'version_check': 'True'}
+[0m07:46:44.717710 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '7dc68195-8ee3-4c2f-8404-71d0c6f56eaa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f3813775760>]}
+[0m07:46:44.846405 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '7dc68195-8ee3-4c2f-8404-71d0c6f56eaa', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f381375be60>]}
+[0m07:46:44.847947 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m07:46:45.034724 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m07:46:45.288508 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m07:46:45.289706 [debug] [MainThread]: Partial parsing: updated file: test_dbt://models/my_first_dbt_model.sql
+[0m07:46:45.672303 [error] [MainThread]: Encountered an error:
+Compilation Error in model my_first_dbt_model (models/my_first_dbt_model.sql)
+  expected token ',', got 'alias'
+    line 12
+      alias='test_dbt_table'
+[0m07:46:45.674312 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 1.4208863, "process_in_blocks": "0", "process_kernel_time": 0.772879, "process_mem_max_rss": "112148", "process_out_blocks": "8", "process_user_time": 3.805468}
+[0m07:46:45.675282 [debug] [MainThread]: Command `dbt run` failed at 07:46:45.675028 after 1.42 seconds
+[0m07:46:45.676056 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38148855e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38127bc4a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7f38139a3260>]}
+[0m07:46:45.676830 [debug] [MainThread]: Flushing usage events
+[0m07:46:47.336960 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:47:04.941629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c203469a3f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2034cbb740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c203469bbf0>]}
+
+
+============================== 07:47:04.947644 | 093913e9-5cd7-454d-9798-d2bf6678a48e ==============================
+[0m07:47:04.947644 [info ] [MainThread]: Running with dbt=1.10.13
+[0m07:47:04.948714 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'use_experimental_parser': 'False', 'profiles_dir': '/root/.dbt', 'indirect_selection': 'eager', 'target_path': 'None', 'printer_width': '80', 'log_format': 'default', 'use_colors': 'True', 'static_parser': 'True', 'warn_error': 'None', 'debug': 'False', 'log_path': '/root/dbt/test_dbt/logs', 'log_cache_events': 'False', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'introspect': 'True', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt run --select my_first_dbt_model'}
+[0m07:47:05.289202 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2034ce40e0>]}
+[0m07:47:05.420062 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2035d1c110>]}
+[0m07:47:05.421658 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m07:47:05.605685 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m07:47:05.858523 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m07:47:05.859787 [debug] [MainThread]: Partial parsing: updated file: test_dbt://models/my_first_dbt_model.sql
+[0m07:47:06.707093 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m07:47:06.734477 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2032770560>]}
+[0m07:47:06.903051 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:47:06.906389 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:47:06.930385 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2035bc9a60>]}
+[0m07:47:06.931289 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m07:47:06.932054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2032f2d3a0>]}
+[0m07:47:06.934616 [info ] [MainThread]: 
+[0m07:47:06.935390 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m07:47:06.936085 [info ] [MainThread]: 
+[0m07:47:06.937112 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m07:47:06.939066 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas'
+[0m07:47:07.032667 [debug] [ThreadPool]: Using postgres connection "list_datas"
+[0m07:47:07.033846 [debug] [ThreadPool]: On list_datas: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m07:47:07.036212 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:47:07.063465 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.027 seconds
+[0m07:47:07.066485 [debug] [ThreadPool]: On list_datas: Close
+[0m07:47:07.069305 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_datas, now list_datas_public)
+[0m07:47:07.081044 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:47:07.081752 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m07:47:07.082380 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m07:47:07.099316 [debug] [ThreadPool]: SQL status: BEGIN in 0.017 seconds
+[0m07:47:07.100028 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:47:07.100722 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m07:47:07.109432 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.008 seconds
+[0m07:47:07.112009 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m07:47:07.113118 [debug] [ThreadPool]: On list_datas_public: Close
+[0m07:47:07.122678 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.123477 [debug] [MainThread]: On master: BEGIN
+[0m07:47:07.124112 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m07:47:07.139293 [debug] [MainThread]: SQL status: BEGIN in 0.015 seconds
+[0m07:47:07.139939 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.140738 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m07:47:07.148766 [debug] [MainThread]: SQL status: SELECT 0 in 0.007 seconds
+[0m07:47:07.150947 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2030710230>]}
+[0m07:47:07.151892 [debug] [MainThread]: On master: ROLLBACK
+[0m07:47:07.152859 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.153538 [debug] [MainThread]: On master: BEGIN
+[0m07:47:07.154918 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m07:47:07.155600 [debug] [MainThread]: On master: COMMIT
+[0m07:47:07.156290 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.156905 [debug] [MainThread]: On master: COMMIT
+[0m07:47:07.157918 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:47:07.158628 [debug] [MainThread]: On master: Close
+[0m07:47:07.163294 [debug] [Thread-1 (]: Began running node model.test_dbt.my_first_dbt_model
+[0m07:47:07.164393 [info ] [Thread-1 (]: 1 of 1 START sql view model public.test_dbt_table .............................. [RUN]
+[0m07:47:07.165309 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now model.test_dbt.my_first_dbt_model)
+[0m07:47:07.166065 [debug] [Thread-1 (]: Began compiling node model.test_dbt.my_first_dbt_model
+[0m07:47:07.186960 [debug] [Thread-1 (]: Writing injected SQL for node "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.188674 [debug] [Thread-1 (]: Began executing node model.test_dbt.my_first_dbt_model
+[0m07:47:07.380473 [debug] [Thread-1 (]: Writing runtime sql for node "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.381947 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.382750 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: BEGIN
+[0m07:47:07.383564 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m07:47:07.399571 [debug] [Thread-1 (]: SQL status: BEGIN in 0.016 seconds
+[0m07:47:07.400391 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.401178 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+
+  create view "datas"."public"."test_dbt_table__dbt_tmp"
+    
+    
+  as (
+    /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+select * 
+from "datas"."public"."users" 
+where signup_date is not null
+order by signup_date
+  );
+[0m07:47:07.427034 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.025 seconds
+[0m07:47:07.438925 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.439726 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."test_dbt_table__dbt_tmp" rename to "test_dbt_table"
+[0m07:47:07.441296 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m07:47:07.470301 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:47:07.471096 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.471884 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:47:07.544661 [debug] [Thread-1 (]: SQL status: COMMIT in 0.072 seconds
+[0m07:47:07.556991 [debug] [Thread-1 (]: Applying DROP to: "datas"."public"."test_dbt_table__dbt_backup"
+[0m07:47:07.569898 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:47:07.570712 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+drop view if exists "datas"."public"."test_dbt_table__dbt_backup" cascade
+[0m07:47:07.572233 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.001 seconds
+[0m07:47:07.576662 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: Close
+[0m07:47:07.579601 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '093913e9-5cd7-454d-9798-d2bf6678a48e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c20327d42c0>]}
+[0m07:47:07.580816 [info ] [Thread-1 (]: 1 of 1 OK created sql view model public.test_dbt_table ......................... [[32mCREATE VIEW[0m in 0.41s]
+[0m07:47:07.582130 [debug] [Thread-1 (]: Finished running node model.test_dbt.my_first_dbt_model
+[0m07:47:07.585454 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.586268 [debug] [MainThread]: On master: BEGIN
+[0m07:47:07.586906 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m07:47:07.604800 [debug] [MainThread]: SQL status: BEGIN in 0.018 seconds
+[0m07:47:07.605800 [debug] [MainThread]: On master: COMMIT
+[0m07:47:07.606618 [debug] [MainThread]: Using postgres connection "master"
+[0m07:47:07.607262 [debug] [MainThread]: On master: COMMIT
+[0m07:47:07.608330 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:47:07.608981 [debug] [MainThread]: On master: Close
+[0m07:47:07.609946 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m07:47:07.610623 [debug] [MainThread]: Connection 'model.test_dbt.my_first_dbt_model' was properly closed.
+[0m07:47:07.611358 [info ] [MainThread]: 
+[0m07:47:07.612309 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.67 seconds (0.67s).
+[0m07:47:07.616712 [debug] [MainThread]: Command end result
+[0m07:47:07.669370 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:47:07.672777 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:47:07.685518 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m07:47:07.686338 [info ] [MainThread]: 
+[0m07:47:07.687369 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m07:47:07.688120 [info ] [MainThread]: 
+[0m07:47:07.689197 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m07:47:07.691304 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.8558373, "process_in_blocks": "0", "process_kernel_time": 0.576193, "process_mem_max_rss": "124100", "process_out_blocks": "2664", "process_user_time": 4.893655}
+[0m07:47:07.692424 [debug] [MainThread]: Command `dbt run` succeeded at 07:47:07.692188 after 2.86 seconds
+[0m07:47:07.693194 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2034d69610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2037781e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7c2032fe0350>]}
+[0m07:47:07.693929 [debug] [MainThread]: Flushing usage events
+[0m07:47:08.935580 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:49:06.649398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4b6a4590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4b604fb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4b030ec0>]}
+
+
+============================== 07:49:06.656093 | 73c082e2-1351-4ba7-a84f-e140ee6dc7a9 ==============================
+[0m07:49:06.656093 [info ] [MainThread]: Running with dbt=1.10.13
+[0m07:49:06.657231 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt run --select my_first_dbt_model', 'no_print': 'None', 'static_parser': 'True', 'fail_fast': 'False', 'cache_selected_only': 'False', 'log_path': '/root/dbt/test_dbt/logs', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'quiet': 'False', 'write_json': 'True', 'use_colors': 'True', 'debug': 'False', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'empty': 'False', 'log_cache_events': 'False', 'log_format': 'default', 'profiles_dir': '/root/.dbt'}
+[0m07:49:06.985054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4a482120>]}
+[0m07:49:07.113354 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4af963c0>]}
+[0m07:49:07.114858 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m07:49:07.299781 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m07:49:07.545639 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m07:49:07.546830 [debug] [MainThread]: Partial parsing: updated file: test_dbt://models/my_first_dbt_model.sql
+[0m07:49:08.378217 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m07:49:08.405568 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d493c80b0>]}
+[0m07:49:08.581637 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:49:08.586010 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:49:08.611766 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d49feab40>]}
+[0m07:49:08.612740 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m07:49:08.613496 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4878c8f0>]}
+[0m07:49:08.616124 [info ] [MainThread]: 
+[0m07:49:08.617007 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m07:49:08.617724 [info ] [MainThread]: 
+[0m07:49:08.618713 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m07:49:08.620765 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas'
+[0m07:49:08.703953 [debug] [ThreadPool]: Using postgres connection "list_datas"
+[0m07:49:08.704833 [debug] [ThreadPool]: On list_datas: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m07:49:08.705549 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m07:49:08.724146 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.019 seconds
+[0m07:49:08.726478 [debug] [ThreadPool]: On list_datas: Close
+[0m07:49:08.728912 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_datas, now list_datas_public)
+[0m07:49:08.740851 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:49:08.741594 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m07:49:08.742220 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m07:49:08.758345 [debug] [ThreadPool]: SQL status: BEGIN in 0.016 seconds
+[0m07:49:08.759029 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m07:49:08.759823 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m07:49:08.766325 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.006 seconds
+[0m07:49:08.768951 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m07:49:08.769984 [debug] [ThreadPool]: On list_datas_public: Close
+[0m07:49:08.779018 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:08.779691 [debug] [MainThread]: On master: BEGIN
+[0m07:49:08.780299 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m07:49:08.795831 [debug] [MainThread]: SQL status: BEGIN in 0.015 seconds
+[0m07:49:08.796520 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:08.797315 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m07:49:08.804391 [debug] [MainThread]: SQL status: SELECT 0 in 0.006 seconds
+[0m07:49:08.806656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d49fe9670>]}
+[0m07:49:08.807538 [debug] [MainThread]: On master: ROLLBACK
+[0m07:49:08.808556 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:08.809209 [debug] [MainThread]: On master: BEGIN
+[0m07:49:08.810589 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m07:49:08.811310 [debug] [MainThread]: On master: COMMIT
+[0m07:49:08.811951 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:08.812593 [debug] [MainThread]: On master: COMMIT
+[0m07:49:08.813545 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:49:08.814218 [debug] [MainThread]: On master: Close
+[0m07:49:08.818893 [debug] [Thread-1 (]: Began running node model.test_dbt.my_first_dbt_model
+[0m07:49:08.820120 [info ] [Thread-1 (]: 1 of 1 START sql table model public.my_first_dbt_model ......................... [RUN]
+[0m07:49:08.821199 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now model.test_dbt.my_first_dbt_model)
+[0m07:49:08.822041 [debug] [Thread-1 (]: Began compiling node model.test_dbt.my_first_dbt_model
+[0m07:49:08.836986 [debug] [Thread-1 (]: Writing injected SQL for node "model.test_dbt.my_first_dbt_model"
+[0m07:49:08.838509 [debug] [Thread-1 (]: Began executing node model.test_dbt.my_first_dbt_model
+[0m07:49:09.077661 [debug] [Thread-1 (]: Writing runtime sql for node "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.079529 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.080308 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: BEGIN
+[0m07:49:09.081035 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m07:49:09.097308 [debug] [Thread-1 (]: SQL status: BEGIN in 0.016 seconds
+[0m07:49:09.098097 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.098966 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+
+  
+    
+
+  create  table "datas"."public"."my_first_dbt_model__dbt_tmp"
+  
+  
+    as
+  
+  (
+    /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+select * 
+from "datas"."public"."users" 
+where signup_date is not null
+order by signup_date
+  );
+  
+[0m07:49:09.236267 [debug] [Thread-1 (]: SQL status: SELECT 7 in 0.136 seconds
+[0m07:49:09.255343 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.256201 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."my_first_dbt_model" rename to "my_first_dbt_model__dbt_backup"
+[0m07:49:09.257924 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m07:49:09.263410 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.264329 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."my_first_dbt_model__dbt_tmp" rename to "my_first_dbt_model"
+[0m07:49:09.265862 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m07:49:09.298980 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:49:09.300000 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.300773 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m07:49:09.346260 [debug] [Thread-1 (]: SQL status: COMMIT in 0.045 seconds
+[0m07:49:09.357852 [debug] [Thread-1 (]: Applying DROP to: "datas"."public"."my_first_dbt_model__dbt_backup"
+[0m07:49:09.369307 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m07:49:09.370420 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+drop table if exists "datas"."public"."my_first_dbt_model__dbt_backup" cascade
+[0m07:49:09.394518 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.023 seconds
+[0m07:49:09.399361 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: Close
+[0m07:49:09.402434 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '73c082e2-1351-4ba7-a84f-e140ee6dc7a9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4ce2d2b0>]}
+[0m07:49:09.403756 [info ] [Thread-1 (]: 1 of 1 OK created sql table model public.my_first_dbt_model .................... [[32mSELECT 7[0m in 0.58s]
+[0m07:49:09.405034 [debug] [Thread-1 (]: Finished running node model.test_dbt.my_first_dbt_model
+[0m07:49:09.407678 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:09.408407 [debug] [MainThread]: On master: BEGIN
+[0m07:49:09.409007 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m07:49:09.424951 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m07:49:09.425718 [debug] [MainThread]: On master: COMMIT
+[0m07:49:09.426370 [debug] [MainThread]: Using postgres connection "master"
+[0m07:49:09.426976 [debug] [MainThread]: On master: COMMIT
+[0m07:49:09.427988 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m07:49:09.428721 [debug] [MainThread]: On master: Close
+[0m07:49:09.429627 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m07:49:09.430253 [debug] [MainThread]: Connection 'model.test_dbt.my_first_dbt_model' was properly closed.
+[0m07:49:09.430906 [info ] [MainThread]: 
+[0m07:49:09.431671 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.81 seconds (0.81s).
+[0m07:49:09.433069 [debug] [MainThread]: Command end result
+[0m07:49:09.472389 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m07:49:09.475607 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m07:49:09.489123 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m07:49:09.490072 [info ] [MainThread]: 
+[0m07:49:09.490949 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m07:49:09.491681 [info ] [MainThread]: 
+[0m07:49:09.492477 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m07:49:09.494559 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.9511046, "process_in_blocks": "0", "process_kernel_time": 0.644351, "process_mem_max_rss": "124408", "process_out_blocks": "2664", "process_user_time": 5.085218}
+[0m07:49:09.495499 [debug] [MainThread]: Command `dbt run` succeeded at 07:49:09.495296 after 2.95 seconds
+[0m07:49:09.496277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4b83dee0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4c215d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e2d4b55de80>]}
+[0m07:49:09.497015 [debug] [MainThread]: Flushing usage events
+[0m07:49:11.087393 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:11:25.464552 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711465e9d250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7114640c3410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711463387f50>]}
+
+
+============================== 08:11:25.472883 | 1cb39d9e-e3d6-4954-92bb-e66408f96a46 ==============================
+[0m08:11:25.472883 [info ] [MainThread]: Running with dbt=1.10.13
+[0m08:11:25.474117 [debug] [MainThread]: running dbt with arguments {'log_path': '/root/dbt/test_dbt/logs', 'static_parser': 'True', 'use_colors': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'empty': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select my_first_dbt_model', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'printer_width': '80', 'no_print': 'None', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'target_path': 'None'}
+[0m08:11:25.817346 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711465c59fa0>]}
+[0m08:11:25.947828 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7114642e4260>]}
+[0m08:11:25.949477 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m08:11:26.133105 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m08:11:26.389897 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 1 files changed.
+[0m08:11:26.391107 [debug] [MainThread]: Partial parsing: updated file: test_dbt://models/my_first_dbt_model.sql
+[0m08:11:27.246111 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m08:11:27.272685 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71146173bfb0>]}
+[0m08:11:27.440077 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:11:27.443489 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:11:27.467782 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7114623345c0>]}
+[0m08:11:27.468722 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m08:11:27.469503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711462b59940>]}
+[0m08:11:27.472087 [info ] [MainThread]: 
+[0m08:11:27.472844 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:11:27.473546 [info ] [MainThread]: 
+[0m08:11:27.474555 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m08:11:27.476966 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas'
+[0m08:11:27.578280 [debug] [ThreadPool]: Using postgres connection "list_datas"
+[0m08:11:27.579137 [debug] [ThreadPool]: On list_datas: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m08:11:27.579911 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:11:27.607100 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.027 seconds
+[0m08:11:27.609732 [debug] [ThreadPool]: On list_datas: Close
+[0m08:11:27.612928 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas_public'
+[0m08:11:27.626304 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:11:27.627076 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m08:11:27.627824 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:11:27.646113 [debug] [ThreadPool]: SQL status: BEGIN in 0.018 seconds
+[0m08:11:27.646854 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:11:27.647653 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m08:11:27.656011 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.008 seconds
+[0m08:11:27.658520 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m08:11:27.659562 [debug] [ThreadPool]: On list_datas_public: Close
+[0m08:11:27.671235 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.671929 [debug] [MainThread]: On master: BEGIN
+[0m08:11:27.672593 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:11:27.688564 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m08:11:27.689297 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.690050 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m08:11:27.698059 [debug] [MainThread]: SQL status: SELECT 0 in 0.007 seconds
+[0m08:11:27.700206 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x71146173b6e0>]}
+[0m08:11:27.701055 [debug] [MainThread]: On master: ROLLBACK
+[0m08:11:27.702110 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.702756 [debug] [MainThread]: On master: BEGIN
+[0m08:11:27.704222 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m08:11:27.704877 [debug] [MainThread]: On master: COMMIT
+[0m08:11:27.705627 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.706385 [debug] [MainThread]: On master: COMMIT
+[0m08:11:27.707453 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:11:27.708398 [debug] [MainThread]: On master: Close
+[0m08:11:27.713388 [debug] [Thread-1 (]: Began running node model.test_dbt.my_first_dbt_model
+[0m08:11:27.714461 [info ] [Thread-1 (]: 1 of 1 START sql table model public.my_first_dbt_model ......................... [RUN]
+[0m08:11:27.715401 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now model.test_dbt.my_first_dbt_model)
+[0m08:11:27.716205 [debug] [Thread-1 (]: Began compiling node model.test_dbt.my_first_dbt_model
+[0m08:11:27.904817 [debug] [Thread-1 (]: Compilation Error in model my_first_dbt_model (models/my_first_dbt_model.sql)
+  'sources' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m08:11:27.907965 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '1cb39d9e-e3d6-4954-92bb-e66408f96a46', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711465c37740>]}
+[0m08:11:27.909255 [error] [Thread-1 (]: 1 of 1 ERROR creating sql table model public.my_first_dbt_model ................ [[31mERROR[0m in 0.19s]
+[0m08:11:27.910450 [debug] [Thread-1 (]: Finished running node model.test_dbt.my_first_dbt_model
+[0m08:11:27.911598 [debug] [Thread-4 (]: Marking all children of 'model.test_dbt.my_first_dbt_model' to be skipped because of status 'error'.  Reason: Compilation Error in model my_first_dbt_model (models/my_first_dbt_model.sql)
+  'sources' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps"..
+[0m08:11:27.915240 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.915938 [debug] [MainThread]: On master: BEGIN
+[0m08:11:27.916584 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:11:27.932413 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m08:11:27.933072 [debug] [MainThread]: On master: COMMIT
+[0m08:11:27.933866 [debug] [MainThread]: Using postgres connection "master"
+[0m08:11:27.934513 [debug] [MainThread]: On master: COMMIT
+[0m08:11:27.935509 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:11:27.936187 [debug] [MainThread]: On master: Close
+[0m08:11:27.937114 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:11:27.937752 [debug] [MainThread]: Connection 'list_datas' was properly closed.
+[0m08:11:27.938369 [debug] [MainThread]: Connection 'model.test_dbt.my_first_dbt_model' was properly closed.
+[0m08:11:27.939014 [info ] [MainThread]: 
+[0m08:11:27.939851 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.46 seconds (0.46s).
+[0m08:11:27.941143 [debug] [MainThread]: Command end result
+[0m08:11:27.979767 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:11:27.983284 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:11:27.995421 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m08:11:27.996227 [info ] [MainThread]: 
+[0m08:11:27.997016 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m08:11:27.997895 [info ] [MainThread]: 
+[0m08:11:27.998774 [error] [MainThread]: [31mFailure in model my_first_dbt_model (models/my_first_dbt_model.sql)[0m
+[0m08:11:27.999643 [error] [MainThread]:   Compilation Error in model my_first_dbt_model (models/my_first_dbt_model.sql)
+  'sources' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m08:11:28.000397 [info ] [MainThread]: 
+[0m08:11:28.001147 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=1
+[0m08:11:28.003088 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 2.661174, "process_in_blocks": "272", "process_kernel_time": 0.963371, "process_mem_max_rss": "123644", "process_out_blocks": "2640", "process_user_time": 5.181648}
+[0m08:11:28.004031 [debug] [MainThread]: Command `dbt run` failed at 08:11:28.003826 after 2.66 seconds
+[0m08:11:28.004836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711465e9d250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711461710cb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x711461710770>]}
+[0m08:11:28.005713 [debug] [MainThread]: Flushing usage events
+[0m08:11:29.477526 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:11:58.674349 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3a5196a0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3b359610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be39e57b00>]}
+
+
+============================== 08:11:58.680603 | b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f ==============================
+[0m08:11:58.680603 [info ] [MainThread]: Running with dbt=1.10.13
+[0m08:11:58.681700 [debug] [MainThread]: running dbt with arguments {'indirect_selection': 'eager', 'log_cache_events': 'False', 'profiles_dir': '/root/.dbt', 'static_parser': 'True', 'fail_fast': 'False', 'write_json': 'True', 'partial_parse': 'True', 'debug': 'False', 'use_experimental_parser': 'False', 'quiet': 'False', 'no_print': 'None', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt run --select my_first_dbt_model', 'cache_selected_only': 'False', 'log_path': '/root/dbt/test_dbt/logs', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_format': 'default', 'empty': 'False', 'printer_width': '80'}
+[0m08:11:59.007117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be39c4db20>]}
+[0m08:11:59.141193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3b47af00>]}
+[0m08:11:59.142767 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m08:11:59.329952 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m08:11:59.578913 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 1 files added, 1 files changed.
+[0m08:11:59.580109 [debug] [MainThread]: Partial parsing: added file: test_dbt://models/schemas.yml
+[0m08:11:59.581113 [debug] [MainThread]: Partial parsing: updated file: test_dbt://models/my_first_dbt_model.sql
+[0m08:12:00.409983 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m08:12:00.438052 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be37bfa360>]}
+[0m08:12:00.605840 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:12:00.609431 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:12:00.634483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be377866c0>]}
+[0m08:12:00.635444 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m08:12:00.636224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be37763350>]}
+[0m08:12:00.639518 [info ] [MainThread]: 
+[0m08:12:00.640335 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:12:00.641016 [info ] [MainThread]: 
+[0m08:12:00.642090 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m08:12:00.643884 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas'
+[0m08:12:00.719861 [debug] [ThreadPool]: Using postgres connection "list_datas"
+[0m08:12:00.720678 [debug] [ThreadPool]: On list_datas: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m08:12:00.721288 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:12:00.741651 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.020 seconds
+[0m08:12:00.744019 [debug] [ThreadPool]: On list_datas: Close
+[0m08:12:00.746435 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_datas, now list_datas_public)
+[0m08:12:00.758129 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:12:00.758839 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m08:12:00.759476 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m08:12:00.776959 [debug] [ThreadPool]: SQL status: BEGIN in 0.017 seconds
+[0m08:12:00.777899 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:12:00.778605 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m08:12:00.784538 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.005 seconds
+[0m08:12:00.787661 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m08:12:00.789027 [debug] [ThreadPool]: On list_datas_public: Close
+[0m08:12:00.800475 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:00.801385 [debug] [MainThread]: On master: BEGIN
+[0m08:12:00.801986 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:12:00.818378 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m08:12:00.819300 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:00.820075 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m08:12:00.827283 [debug] [MainThread]: SQL status: SELECT 0 in 0.006 seconds
+[0m08:12:00.829702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be35d95ac0>]}
+[0m08:12:00.830612 [debug] [MainThread]: On master: ROLLBACK
+[0m08:12:00.831606 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:00.832281 [debug] [MainThread]: On master: BEGIN
+[0m08:12:00.833745 [debug] [MainThread]: SQL status: BEGIN in 0.001 seconds
+[0m08:12:00.834430 [debug] [MainThread]: On master: COMMIT
+[0m08:12:00.835062 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:00.835721 [debug] [MainThread]: On master: COMMIT
+[0m08:12:00.836806 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:12:00.837524 [debug] [MainThread]: On master: Close
+[0m08:12:00.842256 [debug] [Thread-1 (]: Began running node model.test_dbt.my_first_dbt_model
+[0m08:12:00.843316 [info ] [Thread-1 (]: 1 of 1 START sql table model public.my_first_dbt_model ......................... [RUN]
+[0m08:12:00.844350 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now model.test_dbt.my_first_dbt_model)
+[0m08:12:00.845099 [debug] [Thread-1 (]: Began compiling node model.test_dbt.my_first_dbt_model
+[0m08:12:00.991720 [debug] [Thread-1 (]: Writing injected SQL for node "model.test_dbt.my_first_dbt_model"
+[0m08:12:00.993400 [debug] [Thread-1 (]: Began executing node model.test_dbt.my_first_dbt_model
+[0m08:12:01.076745 [debug] [Thread-1 (]: Writing runtime sql for node "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.078467 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.079258 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: BEGIN
+[0m08:12:01.079994 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:12:01.095360 [debug] [Thread-1 (]: SQL status: BEGIN in 0.015 seconds
+[0m08:12:01.096337 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.097114 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+
+  
+    
+
+  create  table "datas"."public"."my_first_dbt_model__dbt_tmp"
+  
+  
+    as
+  
+  (
+    /*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+select * 
+from "datas"."public"."users" 
+where signup_date is not null
+order by signup_date
+  );
+  
+[0m08:12:01.248277 [debug] [Thread-1 (]: SQL status: SELECT 7 in 0.150 seconds
+[0m08:12:01.266692 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.267486 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."my_first_dbt_model" rename to "my_first_dbt_model__dbt_backup"
+[0m08:12:01.269020 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m08:12:01.273791 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.274570 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+alter table "datas"."public"."my_first_dbt_model__dbt_tmp" rename to "my_first_dbt_model"
+[0m08:12:01.275872 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m08:12:01.308943 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m08:12:01.309898 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.310684 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: COMMIT
+[0m08:12:01.333062 [debug] [Thread-1 (]: SQL status: COMMIT in 0.022 seconds
+[0m08:12:01.344700 [debug] [Thread-1 (]: Applying DROP to: "datas"."public"."my_first_dbt_model__dbt_backup"
+[0m08:12:01.356322 [debug] [Thread-1 (]: Using postgres connection "model.test_dbt.my_first_dbt_model"
+[0m08:12:01.357092 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "model.test_dbt.my_first_dbt_model"} */
+drop table if exists "datas"."public"."my_first_dbt_model__dbt_backup" cascade
+[0m08:12:01.380696 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.023 seconds
+[0m08:12:01.385425 [debug] [Thread-1 (]: On model.test_dbt.my_first_dbt_model: Close
+[0m08:12:01.388923 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'b6a2fb0f-55ec-46ee-a81e-f1f544f1ad2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3bda1070>]}
+[0m08:12:01.390322 [info ] [Thread-1 (]: 1 of 1 OK created sql table model public.my_first_dbt_model .................... [[32mSELECT 7[0m in 0.54s]
+[0m08:12:01.391678 [debug] [Thread-1 (]: Finished running node model.test_dbt.my_first_dbt_model
+[0m08:12:01.394594 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:01.395271 [debug] [MainThread]: On master: BEGIN
+[0m08:12:01.395939 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:12:01.412010 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m08:12:01.412961 [debug] [MainThread]: On master: COMMIT
+[0m08:12:01.413688 [debug] [MainThread]: Using postgres connection "master"
+[0m08:12:01.414331 [debug] [MainThread]: On master: COMMIT
+[0m08:12:01.415330 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:12:01.415997 [debug] [MainThread]: On master: Close
+[0m08:12:01.416905 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:12:01.417583 [debug] [MainThread]: Connection 'model.test_dbt.my_first_dbt_model' was properly closed.
+[0m08:12:01.419026 [info ] [MainThread]: 
+[0m08:12:01.419853 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 0.78 seconds (0.78s).
+[0m08:12:01.421355 [debug] [MainThread]: Command end result
+[0m08:12:01.466265 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:12:01.469753 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:12:01.484512 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m08:12:01.485443 [info ] [MainThread]: 
+[0m08:12:01.486310 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:12:01.486984 [info ] [MainThread]: 
+[0m08:12:01.487797 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m08:12:01.490993 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.9238825, "process_in_blocks": "0", "process_kernel_time": 0.515563, "process_mem_max_rss": "124644", "process_out_blocks": "2664", "process_user_time": 5.068858}
+[0m08:12:01.491997 [debug] [MainThread]: Command `dbt run` succeeded at 08:12:01.491788 after 2.93 seconds
+[0m08:12:01.492895 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be39c89430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3a11e570>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72be3a11c1d0>]}
+[0m08:12:01.493710 [debug] [MainThread]: Flushing usage events
+[0m08:12:02.714516 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:51:13.082964 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6426333f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6427eefa40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e642631d940>]}
+
+
+============================== 08:51:13.090755 | 565747b8-fea1-475d-a9ac-5ce4f7a7978c ==============================
+[0m08:51:13.090755 [info ] [MainThread]: Running with dbt=1.10.13
+[0m08:51:13.091832 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'log_cache_events': 'False', 'invocation_command': 'dbt test --select my_first_dbt_model', 'partial_parse': 'True', 'write_json': 'True', 'warn_error': 'None', 'target_path': 'None', 'log_path': '/root/dbt/test_dbt/logs', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'fail_fast': 'False', 'empty': 'None', 'version_check': 'True', 'profiles_dir': '/root/.dbt', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'static_parser': 'True', 'indirect_selection': 'eager', 'introspect': 'True', 'quiet': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'no_print': 'None'}
+[0m08:51:13.427957 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6425a7c9b0>]}
+[0m08:51:13.556722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6427e26cc0>]}
+[0m08:51:13.558340 [info ] [MainThread]: Registered adapter: postgres=1.9.1
+[0m08:51:13.736977 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m08:51:13.986455 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m08:51:13.987246 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m08:51:13.997128 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.test_dbt.example
+[0m08:51:14.081811 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64251e1b50>]}
+[0m08:51:14.253606 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:51:14.256907 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:51:14.301759 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64241fce60>]}
+[0m08:51:14.302712 [info ] [MainThread]: Found 1 model, 2 data tests, 1 source, 447 macros
+[0m08:51:14.303452 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64251e3590>]}
+[0m08:51:14.306407 [info ] [MainThread]: 
+[0m08:51:14.307141 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m08:51:14.307823 [info ] [MainThread]: 
+[0m08:51:14.308834 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m08:51:14.310701 [debug] [ThreadPool]: Acquiring new postgres connection 'list_datas_public'
+[0m08:51:14.406309 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:51:14.407119 [debug] [ThreadPool]: On list_datas_public: BEGIN
+[0m08:51:14.407773 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m08:51:14.432939 [debug] [ThreadPool]: SQL status: BEGIN in 0.025 seconds
+[0m08:51:14.434111 [debug] [ThreadPool]: Using postgres connection "list_datas_public"
+[0m08:51:14.434919 [debug] [ThreadPool]: On list_datas_public: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "list_datas_public"} */
+select
+      'datas' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'public'
+    union all
+    select
+      'datas' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'public'
+  
+[0m08:51:14.446343 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.011 seconds
+[0m08:51:14.449666 [debug] [ThreadPool]: On list_datas_public: ROLLBACK
+[0m08:51:14.450928 [debug] [ThreadPool]: On list_datas_public: Close
+[0m08:51:14.462099 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.462830 [debug] [MainThread]: On master: BEGIN
+[0m08:51:14.463456 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:51:14.479544 [debug] [MainThread]: SQL status: BEGIN in 0.016 seconds
+[0m08:51:14.480320 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.481144 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m08:51:14.493948 [debug] [MainThread]: SQL status: SELECT 0 in 0.012 seconds
+[0m08:51:14.496328 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '565747b8-fea1-475d-a9ac-5ce4f7a7978c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64241fe150>]}
+[0m08:51:14.497283 [debug] [MainThread]: On master: ROLLBACK
+[0m08:51:14.498324 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.498980 [debug] [MainThread]: On master: BEGIN
+[0m08:51:14.500104 [debug] [MainThread]: SQL status: BEGIN in 0.000 seconds
+[0m08:51:14.500870 [debug] [MainThread]: On master: COMMIT
+[0m08:51:14.501532 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.502256 [debug] [MainThread]: On master: COMMIT
+[0m08:51:14.503081 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:51:14.503765 [debug] [MainThread]: On master: Close
+[0m08:51:14.509001 [debug] [Thread-1 (]: Began running node test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594
+[0m08:51:14.509881 [info ] [Thread-1 (]: 1 of 2 START test not_null_my_first_dbt_model_user_id .......................... [RUN]
+[0m08:51:14.510834 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_datas_public, now test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594)
+[0m08:51:14.511672 [debug] [Thread-1 (]: Began compiling node test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594
+[0m08:51:14.544795 [debug] [Thread-1 (]: Writing injected SQL for node "test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594"
+[0m08:51:14.546274 [debug] [Thread-1 (]: Began executing node test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594
+[0m08:51:14.582599 [debug] [Thread-1 (]: Writing runtime sql for node "test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594"
+[0m08:51:14.584130 [debug] [Thread-1 (]: Using postgres connection "test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594"
+[0m08:51:14.584929 [debug] [Thread-1 (]: On test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594: BEGIN
+[0m08:51:14.585690 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:51:14.600807 [debug] [Thread-1 (]: SQL status: BEGIN in 0.015 seconds
+[0m08:51:14.601725 [debug] [Thread-1 (]: Using postgres connection "test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594"
+[0m08:51:14.602515 [debug] [Thread-1 (]: On test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select user_id
+from "datas"."public"."my_first_dbt_model"
+where user_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:51:14.624409 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.021 seconds
+[0m08:51:14.631998 [debug] [Thread-1 (]: On test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594: ROLLBACK
+[0m08:51:14.633070 [debug] [Thread-1 (]: On test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594: Close
+[0m08:51:14.634379 [info ] [Thread-1 (]: 1 of 2 PASS not_null_my_first_dbt_model_user_id ................................ [[32mPASS[0m in 0.12s]
+[0m08:51:14.635687 [debug] [Thread-1 (]: Finished running node test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594
+[0m08:51:14.636548 [debug] [Thread-1 (]: Began running node test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc
+[0m08:51:14.637630 [info ] [Thread-1 (]: 2 of 2 START test unique_my_first_dbt_model_user_id ............................ [RUN]
+[0m08:51:14.638562 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.test_dbt.not_null_my_first_dbt_model_user_id.67c3ca6594, now test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc)
+[0m08:51:14.639331 [debug] [Thread-1 (]: Began compiling node test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc
+[0m08:51:14.650769 [debug] [Thread-1 (]: Writing injected SQL for node "test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc"
+[0m08:51:14.651837 [debug] [Thread-1 (]: Began executing node test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc
+[0m08:51:14.655804 [debug] [Thread-1 (]: Writing runtime sql for node "test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc"
+[0m08:51:14.656904 [debug] [Thread-1 (]: Using postgres connection "test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc"
+[0m08:51:14.657693 [debug] [Thread-1 (]: On test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc: BEGIN
+[0m08:51:14.658445 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m08:51:14.672772 [debug] [Thread-1 (]: SQL status: BEGIN in 0.014 seconds
+[0m08:51:14.673583 [debug] [Thread-1 (]: Using postgres connection "test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc"
+[0m08:51:14.674374 [debug] [Thread-1 (]: On test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc: /* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "test_dbt", "target_name": "dev", "node_id": "test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    user_id as unique_field,
+    count(*) as n_records
+
+from "datas"."public"."my_first_dbt_model"
+where user_id is not null
+group by user_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m08:51:14.677195 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.002 seconds
+[0m08:51:14.679940 [debug] [Thread-1 (]: On test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc: ROLLBACK
+[0m08:51:14.681010 [debug] [Thread-1 (]: On test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc: Close
+[0m08:51:14.682280 [info ] [Thread-1 (]: 2 of 2 PASS unique_my_first_dbt_model_user_id .................................. [[32mPASS[0m in 0.04s]
+[0m08:51:14.683573 [debug] [Thread-1 (]: Finished running node test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc
+[0m08:51:14.686576 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.687298 [debug] [MainThread]: On master: BEGIN
+[0m08:51:14.688277 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m08:51:14.702683 [debug] [MainThread]: SQL status: BEGIN in 0.014 seconds
+[0m08:51:14.703582 [debug] [MainThread]: On master: COMMIT
+[0m08:51:14.704254 [debug] [MainThread]: Using postgres connection "master"
+[0m08:51:14.704884 [debug] [MainThread]: On master: COMMIT
+[0m08:51:14.705852 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m08:51:14.706542 [debug] [MainThread]: On master: Close
+[0m08:51:14.707403 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m08:51:14.707993 [debug] [MainThread]: Connection 'test.test_dbt.unique_my_first_dbt_model_user_id.dca25957fc' was properly closed.
+[0m08:51:14.708698 [info ] [MainThread]: 
+[0m08:51:14.709478 [info ] [MainThread]: Finished running 2 data tests in 0 hours 0 minutes and 0.40 seconds (0.40s).
+[0m08:51:14.711357 [debug] [MainThread]: Command end result
+[0m08:51:14.748640 [debug] [MainThread]: Wrote artifact WritableManifest to /root/dbt/test_dbt/target/manifest.json
+[0m08:51:14.751653 [debug] [MainThread]: Wrote artifact SemanticManifest to /root/dbt/test_dbt/target/semantic_manifest.json
+[0m08:51:14.764810 [debug] [MainThread]: Wrote artifact RunExecutionResult to /root/dbt/test_dbt/target/run_results.json
+[0m08:51:14.765555 [info ] [MainThread]: 
+[0m08:51:14.766381 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m08:51:14.767128 [info ] [MainThread]: 
+[0m08:51:14.767876 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m08:51:14.769712 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 1.7983263, "process_in_blocks": "0", "process_kernel_time": 0.608274, "process_mem_max_rss": "119956", "process_out_blocks": "1824", "process_user_time": 4.112569}
+[0m08:51:14.770658 [debug] [MainThread]: Command `dbt test` succeeded at 08:51:14.770457 after 1.80 seconds
+[0m08:51:14.771412 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e6426adb6e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64241c1010>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e64255f6330>]}
+[0m08:51:14.772144 [debug] [MainThread]: Flushing usage events
+[0m08:51:16.425963 [debug] [MainThread]: An error was encountered while trying to flush usage events
